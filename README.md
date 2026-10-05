@@ -21,8 +21,8 @@ Explain what feature engineering is, why it is important, and how to do it.
 
 | Topic | About |
 | ------ | ------ |
-| [Full Lesson Deck](./01-slides/)| A walkthrough of feature engineering in 5 parts: Why Feature Engineering Matters; Working with Categorical Data; Binning Continuous Variables; Transforming Continuous Variables; and Pipelines |
-| [02 feature engineering notebook](./02-feature-engineering/) | A demonstration of how to do feature engineering |
+| [Full Lesson Deck](https://github.com/ga-curriculum/eda-feature-engineering/blob/main/01-slides/EDA-Feature-Engineering.pdf){:target="_blank"}| A walkthrough of feature engineering in 5 parts: Why Feature Engineering Matters; Working with Categorical Data; Binning Continuous Variables; Transforming Continuous Variables; and Pipelines |
+| [02 feature engineering notebook](https://github.com/ga-curriculum/eda-feature-engineering/tree/main/02-feature-engineering){:target="_blank"} | A demonstration of how to do feature engineering |
 
 
 ## Prerequisites
